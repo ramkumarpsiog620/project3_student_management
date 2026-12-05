@@ -1,0 +1,28 @@
+# Visual Studio and .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# React and Node.js
+node_modules/
+dist/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Testing
+TestResults/
+*.trx
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db

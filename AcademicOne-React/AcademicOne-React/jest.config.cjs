@@ -1,0 +1,1 @@
+module.exports = {testEnvironment:'jsdom',transform:{'^.+\\.[jt]sx?$':'babel-jest'},setupFilesAfterEnv:['<rootDir>/jest.setup.js'],moduleNameMapper:{'\\.(css|less|scss|sass)$':'<rootDir>/tests/styleMock.cjs'},testMatch:['**/tests/**/*.test.jsx','**/tests/**/*.test.js'],clearMocks:true};
